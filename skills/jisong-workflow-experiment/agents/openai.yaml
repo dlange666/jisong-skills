@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jisong Workflow Experiment"
+  short_description: "Run controlled SDD/TDD experiments"
+  default_prompt: "Use $jisong-workflow-experiment to compare this candidate against the retained version, record the decision, and trigger promotion when the candidate wins."

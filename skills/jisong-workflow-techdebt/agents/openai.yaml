@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jisong Workflow Tech Debt"
+  short_description: "Record deferred work without implementing it"
+  default_prompt: "Use $jisong-workflow-techdebt to capture this follow-up in the local tracker or shared tech-debt template without promoting it into implementation."

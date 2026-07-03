@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jisong Workflow"
+  short_description: "Route tasks through local SDD/TDD docs"
+  default_prompt: "Use $jisong-workflow to read this repo's control docs, classify the task, choose the matching route, and use shared templates only when local templates are missing."

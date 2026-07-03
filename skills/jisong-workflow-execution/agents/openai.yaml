@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jisong Workflow Execution"
+  short_description: "Run gated SDD/TDD delivery"
+  default_prompt: "Use $jisong-workflow-execution to classify this task, run the SDD/TDD loop with evidence, review gates, and ops gates, then stop at the local delivery boundary."

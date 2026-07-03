@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jisong Workflow Cleanup"
+  short_description: "Clean stale code under local repo rules"
+  default_prompt: "Use $jisong-workflow-cleanup to consolidate stale paths and record cleanup with the local or shared cleanup template."
